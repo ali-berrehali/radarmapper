@@ -10,6 +10,19 @@ corrects its pose on **loop closure** when it revisits a place.
 
 ![How it works](diagram.png)
 
+![Live display capture from the device](device-display.jpg)
+
+*Live display capture from the device — 3D map with the LiDAR point cloud, radar targets and the planned path.*
+
+**Display legend**
+- 🟢 Green dots — LiDAR point cloud: walls and obstacles mapped by the LD19
+- 🟡 Yellow crosshair markers — radar targets tracked by the RD-03D
+- 🔵 Blue line — planned path
+- Top left — status: coordinates, link, mode (Display 3D), battery, follow/map state
+- Top right — processing status
+- Bottom left — telemetry: position, velocity, altitude, heading, speed, time
+- Bottom right — mission objects 1, 2, 3
+
 This is project #1 in the agreed order (1. SLAM, 2. ArduSub,
 3. Medusa). It is finished: Phases 1 and 2 are both done and
 verified below.
@@ -107,6 +120,7 @@ RD-03D radar --UDP 5006--> tracker (tracker.py) --> IDs T1, T2, ...
 | `test_slam.py` | Unit tests, no framework needed |
 | `requirements.txt` | `numpy`, `pygame` |
 | `diagram.png` | Architecture diagram: how the whole system works |
+| `device-display.jpg` | Live display capture from the device |
 | `map_output.png` | Map image from the 400-scan verification run |
 | `map_long.png` | Map image from the 1200-scan verification run |
 | `saved_room.npz` / `.png` | Saved map from the 400-scan run |
